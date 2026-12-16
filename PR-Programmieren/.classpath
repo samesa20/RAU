@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-25">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="src" path="Einstieg"/>
+	<classpathentry kind="src" path="Methoden"/>
+	<classpathentry kind="src" path="Array"/>
+	<classpathentry kind="src" path="JavaVertiefung"/>
+	<classpathentry kind="src" path="KlassenUndObjekte"/>
+	<classpathentry kind="src" path="String"/>
+	<classpathentry kind="src" path="UmsetzungKlassendiagramme"/>
+	<classpathentry kind="src" path="Exxceptions"/>
+	<classpathentry kind="src" path="Threads"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.USER_LIBRARY/JavaFX"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
